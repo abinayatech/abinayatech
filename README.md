@@ -56,4 +56,3 @@ Computer Science Student @ Sri Ramakrishna Engineering College,Coimbatore.
 
 [![LeetCode Stats](https://leetcard.jacoblin.cool/abinaya__saravanan?theme=dark&font=Marcellus&ext=contest)](https://leetcode.com/u/abinaya__saravanan/)
 
-[![Abinaya's github activity graph](https://github-readme-activity-graph.vercel.app/graph?username=abinayatech&bg_color=0d1117&color=f7f7fa&line=5eda0b&point=f5f6fa&area=true&hide_border=true)](https://github.com/ashutosh00710/github-readme-activity-graph)
